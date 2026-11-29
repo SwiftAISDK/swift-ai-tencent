@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/tencent",
-      "reviewedVersion": "3.0.5",
+      "reviewedVersion": "3.0.7",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-tencent/Porting/upstream-tests.json; Packages/swift-ai-tencent/Porting/integration.json; 2026-11-22 delta: Docs/Archive/WeeklyUpstreamAudit20261122.json",
+      "evidence": "Packages/swift-ai-tencent/Porting/upstream-tests.json; Packages/swift-ai-tencent/Porting/integration.json; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
       "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-tHpv7s0BWNm0IFGECgPtrenfp9HsZqG9cb5iPr2V0U0gw2PZemNv+zwYYuLlW/RlAR6+35vaQesQCXjefWWx5Q==",
-      "sourceRef": "npm:@ai-sdk/tencent@3.0.5",
-      "testRef": "3dad57f204c7332178d28c3467c7311875b66a3e",
+      "archiveIntegrity": "sha512-Ul80gndMMGzF0jY3TXaWzvuqp9iatLT2cl+gzPMiSsfUfE6r9gnFBZjFK4TpzIpW3/zGqDO/uQWjgdGYZriITA==",
+      "sourceRef": "npm:@ai-sdk/tencent@3.0.7",
+      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
-        "ProviderV4",
         "LanguageModelV4",
+        "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "2026-11-22: reviewed the published source and declarations and the matching-release test diffs. Native evidence and explicitly retained coverage gaps are in Docs/Archive/WeeklyUpstreamAudit20261122.json."
+      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
     }
   ]
 }
