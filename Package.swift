@@ -10,8 +10,8 @@ let package = Package(
         .library(name: "SwiftAITencent", targets: ["SwiftAITencent"])
     ],
     dependencies: [
-        .package(url: "https://github.com/SwiftAISDK/swift-ai-core.git", from: "1.5.0"),
-        .package(url: "https://github.com/SwiftAISDK/swift-ai-openai-compatible.git", from: "1.2.1")
+        .package(url: "https://github.com/SwiftAISDK/swift-ai-core.git", from: "1.9.0"),
+        .package(url: "https://github.com/SwiftAISDK/swift-ai-openai-compatible.git", from: "1.4.0")
     ],
     targets: [
         .target(name: "SwiftAITencent", dependencies: [.product(name: "SwiftAIProvider", package: "swift-ai-core"), .product(name: "SwiftAITransport", package: "swift-ai-core"), .product(name: "SwiftAIProviderUtilities", package: "swift-ai-core"), .product(name: "SwiftAIOpenAICompatible", package: "swift-ai-openai-compatible")]),

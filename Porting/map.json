@@ -18,6 +18,7 @@
   ],
   "swift": {
     "sources": [
+      "Sources/SwiftAITencent/PublishedModelCapabilities.swift",
       "Sources/SwiftAITencent/TencentCloudAPI.swift",
       "Sources/SwiftAITencent/TencentProvider.swift",
       "Sources/SwiftAITencent/TencentResponseValidation.swift",
