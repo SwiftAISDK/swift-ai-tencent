@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-tencent",
-  "version": "1.1.0",
-  "releaseID": "weekly-upstream-20261206",
+  "version": "1.1.1",
+  "releaseID": "weekly-upstream-20261213",
   "source": {
-    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
-    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
     "workingTree": false,
-    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
   },
   "dependencies": [
     {
@@ -21,29 +21,29 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261206",
-      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/tencent 3.0.11.",
-      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.5.0 to 1.9.0, swift-ai-openai-compatible 1.2.1 to 1.4.0."
+      "id": "weekly-upstream-20261213",
+      "notes": "Refresh the @ai-sdk/tencent request identity to 3.0.16.",
+      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-tencent",
   "upstream": [
     {
       "name": "@ai-sdk/tencent",
-      "reviewedVersion": "3.0.11",
+      "reviewedVersion": "3.0.16",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-tencent/Porting/upstream-tests.json; Packages/swift-ai-tencent/Porting/integration.json; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "Packages/swift-ai-tencent/Porting/upstream-tests.json; Packages/swift-ai-tencent/Porting/integration.json; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-ijKKyS9W1SoR02jfeN3RWQFwk87vi4fg9mTSZ/9JDNQJHsOhjsDmadlel67sRcppQbkE5yQfHDAU1TWeVEOkDA==",
-      "sourceRef": "npm:@ai-sdk/tencent@3.0.11",
-      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
+      "archiveIntegrity": "sha512-HrM5qohyah8Zbq7fcnwX2NBXFZ6EimhM1JWRdf3hghL7GliqkRgUTxe6PVQmozFXz5WyRDBYJDgwDMTkCyJeGw==",
+      "sourceRef": "npm:@ai-sdk/tencent@3.0.16",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/tencent request identity to 3.0.16."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -70,7 +70,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-tencent/Sources/SwiftAITencent/PublishedModelCapabilities.swift",
-      "sha256": "8993d5bfacb1f3d9ec2eb9830bcc95cd05c0dcb7e92d3e819e67e2e834ac90a1"
+      "sha256": "7cfa5da12227198271a7aaeedc01eaf21795e30d8a77f6e91ad2357b72888a07"
     },
     {
       "canonicalPath": "Packages/swift-ai-tencent/Sources/SwiftAITencent/TencentCloudAPI.swift",
@@ -78,7 +78,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-tencent/Sources/SwiftAITencent/TencentProvider.swift",
-      "sha256": "87d52f6405b6e5144388b4e95761d748b983431c6989589af56c787658899e0f"
+      "sha256": "3e7fd5a866d06660b749f7183d215cff7e6b5d4d37ee5671eacca9c305f0c276"
     },
     {
       "canonicalPath": "Packages/swift-ai-tencent/Sources/SwiftAITencent/TencentResponseValidation.swift",
@@ -110,7 +110,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-tencent/Tests/SwiftAITencentTests/TencentProviderUpstreamTests.swift",
-      "sha256": "46b787a4efd36602ec528ee89e21089e2f4f8c11f78c41e8a3863e0e9c9efd55"
+      "sha256": "1908e951034336f25d22d6eec09aec79ba55d9df73d1a27f2c01cd1dab752b10"
     },
     {
       "canonicalPath": "Packages/swift-ai-tencent/Tests/SwiftAITencentTests/TencentTestSupport.swift",

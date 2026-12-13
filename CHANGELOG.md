@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0
+## 1.1.1
 
-- Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/tencent 3.0.11.
-  Compatibility: Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.5.0 to 1.9.0, swift-ai-openai-compatible 1.2.1 to 1.4.0.
+- Refresh the @ai-sdk/tencent request identity to 3.0.16.
+  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
