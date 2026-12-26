@@ -1,49 +1,49 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-tencent",
-  "version": "1.1.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.1.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     },
     {
       "package": "swift-ai-openai-compatible",
-      "from": "1.4.0"
+      "from": "1.5.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/tencent request identity to 3.0.16.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh @ai-sdk/tencent request identification.",
+      "compatibility": "Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-tencent",
   "upstream": [
     {
       "name": "@ai-sdk/tencent",
-      "reviewedVersion": "3.0.16",
+      "reviewedVersion": "3.0.23",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-tencent/Porting/upstream-tests.json; Packages/swift-ai-tencent/Porting/integration.json; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
-      "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-HrM5qohyah8Zbq7fcnwX2NBXFZ6EimhM1JWRdf3hghL7GliqkRgUTxe6PVQmozFXz5WyRDBYJDgwDMTkCyJeGw==",
-      "sourceRef": "npm:@ai-sdk/tencent@3.0.16",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "evidence": "Packages/swift-ai-tencent/Porting/map.json and the package test suite. Matching-release comparison for 3.0.16 to 3.0.23.",
+      "reviewStatus": "imported-reviewed-with-gaps",
+      "archiveIntegrity": "sha512-5trLhqi2XuFs6V0NxV6PPnDNfM45hQUyY+zmeWzRehYEscoY0c3GdYk3NDCt1mRy05cmlRPGJLvHl2SwT4FpMQ==",
+      "sourceRef": "npm:@ai-sdk/tencent@3.0.23",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/tencent request identity to 3.0.16."
+      "contractReview": "The published runtime matches after normalizing the version, whitespace and comments. Refresh the request identity. TypeScript model option inference is specific to the upstream API."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -78,7 +78,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-tencent/Sources/SwiftAITencent/TencentProvider.swift",
-      "sha256": "3e7fd5a866d06660b749f7183d215cff7e6b5d4d37ee5671eacca9c305f0c276"
+      "sha256": "2ae4a9b312e626f21164395ebbc352f1d584f94c694ca85452915ac4a8c97fe6"
     },
     {
       "canonicalPath": "Packages/swift-ai-tencent/Sources/SwiftAITencent/TencentResponseValidation.swift",
@@ -110,7 +110,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-tencent/Tests/SwiftAITencentTests/TencentProviderUpstreamTests.swift",
-      "sha256": "1908e951034336f25d22d6eec09aec79ba55d9df73d1a27f2c01cd1dab752b10"
+      "sha256": "6eb9d1edb03ba3a14b9b17adfdad260632dbff2bb58805c331ce21ef46d3d7b6"
     },
     {
       "canonicalPath": "Packages/swift-ai-tencent/Tests/SwiftAITencentTests/TencentTestSupport.swift",
